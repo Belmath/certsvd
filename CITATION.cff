@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below and this software release."
+title: "certsvd: certified incremental truncated SVD with residual tracking"
+version: 1.0.1
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: Ali
+    given-names: Bello Muhammad
+    affiliation: "Department of Mathematics and Statistics, Federal University of Kashere, Nigeria"
+# repository-code: "https://github.com/<your-account>/certsvd"   # fill in after creating the repository
+# doi: "10.5281/zenodo.<number>"                                # fill in after the Zenodo release
+keywords:
+  - incremental SVD
+  - low-rank updates
+  - a posteriori error bound
+  - validated numerics
+  - Lennard-Jones
+preferred-citation:
+  type: article
+  title: "Certified adaptive truncation for sequences of low-rank updates to a truncated SVD, with application to far-field Lennard-Jones interaction blocks"
+  authors:
+    - family-names: Ali
+      given-names: Bello Muhammad
+  journal: "Numerical Algorithms"
+  status: submitted
+  year: 2026
