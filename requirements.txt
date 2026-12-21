@@ -1,0 +1,4 @@
+numpy>=1.22          # package and all experiments
+matplotlib>=3.5      # figures (make_figures.py)
+pytest>=7            # tests
+python-flint>=0.6    # only for e8_validated.py and check_patch_gram.py (ball arithmetic)
