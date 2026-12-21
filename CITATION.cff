@@ -8,8 +8,8 @@ authors:
   - family-names: Ali
     given-names: Bello Muhammad
     affiliation: "Department of Mathematics and Statistics, Federal University of Kashere, Nigeria"
-# repository-code: "https://github.com/<your-account>/certsvd"   # fill in after creating the repository
-# doi: "10.5281/zenodo.<number>"                                # fill in after the Zenodo release
+repository-code: "https://github.com/Belmath/certsvd"  
+doi: "10.5281/zenodo.25488958"
 keywords:
   - incremental SVD
   - low-rank updates
